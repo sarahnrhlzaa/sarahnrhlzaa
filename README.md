@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXkxbnRkZXU0eTFlYzA0Nmg3djI2Ymxwam9nN3d6bmtkbHN0cmJpYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/L1R1tvI9svkIWwpVYr/giphy.gif" width="100"/>
   
-  <h1 align="center">Hello Everyone! I'm Sarah Nurhaliza</h1>
-  <h3 align="center">Backend-Focused | Full Stack Developer</h3>
+  <h1 align="center">Hi, I'm Sarah Nurhaliza!✨</h1>
+  <h3 align="center">Full Stack Developer | Backend-Focused</h3>
 
   <p>
     <!-- BOLD WARNA: LinkedIn biru tua, Gmail merah terang, GitHub ungu tua, Portfolio navy -->
