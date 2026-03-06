@@ -5,7 +5,6 @@
   <h3 align="center">Full Stack Developer | Backend-Focused</h3>
 
   <p>
-    <!-- BOLD WARNA: LinkedIn biru tua, Gmail merah terang, GitHub ungu tua, Portfolio navy -->
     <a href="https://linkedin.com/in/sarah-nurhaliza-a12927300" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A4B8A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
@@ -15,7 +14,7 @@
     <a href="https://github.com/sarahnrhlzaa" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-5A4E8C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
     </a>
-    <a href="https://sarahnrhlzaa.vercel.app" target="_blank">
+    <a href="https://portofolio-sarah-nurhaliza.netlify.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0A1A3A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
     </a>
   </p>
